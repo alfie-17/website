@@ -1,0 +1,16 @@
+*.pyc
+__pycache__/
+db.sqlite3
+/static/
+/media/
+.env
+*.log
+*.pot
+*.py[cod]
+*.sqlite3
+.DS_Store
+*.pyo
+*.idea/
+*.vscode/
+*.swp
+node_modules/
